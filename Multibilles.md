@@ -1,6 +1,6 @@
 ### Allumer les locks
 
-### Bloqué des billes
+### Bloquer des billes
 
 ### Multibille #1
 
