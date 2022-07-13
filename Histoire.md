@@ -1,3 +1,3 @@
 ### Avancer l'histoire
 
-### Finale
+### Finale de l'histoire
