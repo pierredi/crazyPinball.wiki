@@ -4,6 +4,6 @@
 ---
 A détailler
 
-**Objectif principaux**
+**Objectifs principaux**
 ---
 A détailler
