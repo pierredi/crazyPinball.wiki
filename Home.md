@@ -1,5 +1,5 @@
 **Pinball CrazyFlip early proto**
 
-### Thème et objectif principaux
+**Thème et objectif principaux**
 ---
 A détailler
