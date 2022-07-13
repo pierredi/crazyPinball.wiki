@@ -1,0 +1,5 @@
+## Règles à définir 
+Skill shots / Ball save / Mystery / Playfield multiplicateurs (x2..) / Vidéo mode / Extra Ball / Special
+
+## Production Artwork
+Dessin plateau / Animation LCD / Sons unitaires / Musiques 
