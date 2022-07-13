@@ -12,5 +12,8 @@ Selon le sujet de l'histoire, autant d'étapes peuvent être définies pour soit
 
 `Exemple : à l'issue de la première étape, le playfield est multiplié par 2 pendant 60 secondes, idéal avant de lancer une multi ou une mission`
 
+### Affichage de l'avancée l'histoire
+_TODO_
+
 ### Finale de l'histoire
 _TODO_
