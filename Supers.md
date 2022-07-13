@@ -1,4 +1,5 @@
 ### Super Jets
+@[pierredi](https://github.com/pierredi)
 
 ### Super Loops
 
