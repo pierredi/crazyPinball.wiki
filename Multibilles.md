@@ -1,9 +1,9 @@
-## Allumer les locks
+### Allumer les locks
 
-## Bloqué des billes
+### Bloqué des billes
 
-## Multibille #1
+### Multibille #1
 
-## Multibille #2
+### Multibille #2
 
-## Multibille #3
+### Multibille #3
