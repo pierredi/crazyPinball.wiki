@@ -1,5 +1,5 @@
 ## Règles à définir 
-Skill shots / Ball save / Mystery / Playfield multiplicateurs (x2..) / Vidéo mode / Extra Ball / Special / Bonus / Secret Combos
+Skill shots / Ball save / Kickback / Mystery / Playfield multiplicateurs (x2..) / Vidéo mode / Extra Ball / Special / Bonus / Secret Combos
 
 ## Production Artwork
 Dessin plateau / Animation LCD / Sons unitaires / Musiques 
