@@ -1,4 +1,4 @@
-Tous les compteurs de Super sont ré initialisés à chaque bille.
+Tous les compteurs de Super sont ré initialisés à chaque bille. Dans la même bille, activer tous les supers pour enclencher la Finale Supers. A l'issue de la finale, tous les compteurs sont remis à zéro pour le reste de la partie. Par contre, la finale est comptabilisée pour atteindre la Mission Principale.
 
 ### Super Jets
 
@@ -26,5 +26,3 @@ _A CONFIRMER_ lien avec le Multiplicateur de Playfied
 
 ### Finale Supers
 _TODO_
-
-Dans la même bille, activer tous les supers pour enclencher la Finale Supers. A l'issue de la finale, tous les compteurs sont remis à zéro pour le reste de la partie. Par contre, la finale est comptabilisée pour atteindre la Mission Principale.
