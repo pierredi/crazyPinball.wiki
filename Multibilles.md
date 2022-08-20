@@ -2,7 +2,7 @@
 _TODO_
 
 ### Bloquer des billes
-Scoop entre les pops _à confirmer_
+Scoop entre les pops - lock virtuel _à confirmer_
 
 ### Multibille #1
 [@pierredi](https://github.com/pierredi)
