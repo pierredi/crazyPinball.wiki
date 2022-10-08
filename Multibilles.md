@@ -12,7 +12,7 @@ Scoop entre les pops - lock virtuel _à confirmer_
 Dans le mystery
 
 ### Multibille #1
-A trois billes, basé sur le décompte de switch. Exemple en cinq fois (CRAZY) : 10 switch + tir scoop, puis 20, 30, 40 et 50 + tir scoop à chaque fois. Et enfin Super JackPot dans la tir de la shooterlane.
+A trois billes, basé sur le décompte de switch. Exemple en cinq fois (CRAZY) : 10 switch + tir scoop, puis 20, 30, 40 et 50 + tir scoop à chaque fois. Et enfin Super JackPot dans la tir de la shooterlane qui valide la multi. Et ça recommence.
 
 ### Multibille #2
 [@pierredi](https://github.com/pierredi)
