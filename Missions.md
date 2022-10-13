@@ -1,16 +1,18 @@
 ### Allumer les missions
-@manuj85
+**1ere étape :** Allumer les cinq fiches (STEAM) pour 
+
+**2eme étape :** Faire monter la vapeur de 0 à 100%. De plus en plus dur, première mission faire trois fois un des loops, seconde mission, faire trois fois les deux loops, troisième mission faire trois fois les deux loops et les deux rampes.
+
+**3eme étape :** Viser le scoop pour déclencher la mission
 
 ### Mission #1 - Kraken
 `Nom masculin norvégien désignant un monstre marin des légendes scandinaves, généralement représenté sous la forme d'un poulpe géant.`
 
 Cette mission se divise en trois parties.
 
-**Lancement (temporaire)** A la fin des super loops
+**1ere étape :** Réaliser les trois tirs deux fois : loop gauche, loop central, loop droit. Ils sont allumé en violet (1er tir) puis ils clignotent en violet et ensuite s'éteignent (2eme tir). Quand tous les tirs sont fait on passe à la phase 2.
 
-**1ere étape :** Réaliser les cinq tirs deux fois : loop gauche, rampe gauche, loop central, rampe droite, loop droit. Ils sont allumé en violet (1er tir) puis ils clignotent en violet et ensuite s'éteignent (2eme tir). Quand tous les tirs sont fait on passe à la phase 2.
-
-**2eme étape :** Réaliser à nouveau deux fois ces cinq tirs pour les passer en rouge : loop gauche, rampe gauche, loop central, rampe droite, loop droit. Attention : une fois allumé en rouge, il faut éviter le tir, sinon il repasse en violet !
+**2eme étape :** Réaliser à nouveau deux fois ces trois tirs pour les passer en rouge : loop gauche, loop central, loop droit. Attention : une fois allumé en rouge, il faut éviter le tir, sinon il repasse en violet !
 
 **Finale Kraken :** _à détailler_
 
