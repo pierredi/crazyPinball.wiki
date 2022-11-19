@@ -1,7 +1,7 @@
 ### Allumer les missions
 **1ere étape :** Allumer les cinq fiches (STEAM) pour activer la machine à vapeur
 
-**2eme étape :** Faire monter la pression de la vapeur de 0 à 100%. De plus en plus dur : première mission faire trois fois un des loops, seconde mission, faire trois fois les deux loops, troisième mission faire trois fois les deux loops et les deux rampes.
+**2eme étape :** Faire monter la pression de la vapeur de 0 à 100%. De plus en plus dur : première mission faire trois loops, seconde mission, faire une fois les trois loops, troisième mission faire une fois les trois loops et les deux rampes.
 
 **3eme étape :** Viser le scoop pour déclencher la mission
 
