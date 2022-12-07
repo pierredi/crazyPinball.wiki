@@ -6,20 +6,20 @@
 **3eme étape :** Viser le scoop pour déclencher la mission
 
 ### Mission #1 - Kraken
-`Nom masculin norvégien désignant un monstre marin des légendes scandinaves, généralement représenté sous la forme d'un poulpe géant.`
+_Épisode de vingt milles lieux sous les mers_ `Nom masculin norvégien désignant un monstre marin des légendes scandinaves, généralement représenté sous la forme d'un poulpe géant.`
 
 Cette mission se divise en trois parties.
 
-**1ere étape :** Réaliser les trois tirs deux fois : loop gauche, loop central, loop droit. Ils sont allumé en violet (1er tir) puis ils clignotent en violet et ensuite s'éteignent (2eme tir). Quand tous les tirs sont fait on passe à la phase 2.
+**1ere étape :** Réaliser les trois tirs deux fois : loop gauche, loop du côté, loop droit. Ils sont allumé en violet (1er tir) puis ils clignotent en violet et ensuite s'éteignent (2eme tir). Quand tous les tirs sont fait on passe à la phase 2.
 
-**2eme étape :** Réaliser à nouveau deux fois ces trois tirs pour les passer en rouge : loop gauche, loop central, loop droit. Attention : une fois allumé en rouge, il faut éviter le tir, sinon il repasse en violet !
+**2eme étape :** Réaliser à nouveau deux fois ces trois tirs pour les passer en rouge : loop gauche, loop du côté, loop droit. Attention : une fois allumé en rouge, il faut éviter le tir, sinon il repasse en violet !
 
 **Finale Kraken :** _à détailler_
 
 ### Mission #2 - Mushroom Seashore
-`La côte est constellée d'ossements fossiles et abrite une forêt de champignons fossiles géants`
+_Épisode de Voyage au centre de la Terre_ `L'expédition est arrivée au bord d'une étendue d'eau souterraine qui ressemble à une véritable mer, enfermée dans une caverne aux proportions gigantesques et éclairée par des phénomènes électriques. La côte est constellée d'ossements fossiles et abrite une forêt de champignons fossiles géants`
 
-Cette mission est un compte à rebours avec des tirs à enchaîner :
+Cette mission est un compte à rebours de 30 secondes avec des tirs à enchaîner dans l'ordre : Rampe gauche, une des cibles du centre (A ou M), rampe droite, une des cibles de gauche (S, T ou E), loop central et finir par le retour dans le lanceur.
 
 ### Mission #3
 @manuj85
