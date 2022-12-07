@@ -6,7 +6,7 @@
 **3eme étape :** Viser le scoop pour déclencher la mission
 
 ### Mission #1 - Kraken
-_Épisode de vingt milles lieux sous les mers_ `Nom masculin norvégien désignant un monstre marin des légendes scandinaves, généralement représenté sous la forme d'un poulpe géant.`
+_Épisode de Vingt milles lieux sous les mers_ `Nom masculin norvégien désignant un monstre marin des légendes scandinaves, généralement représenté sous la forme d'un poulpe géant.`
 
 Cette mission se divise en trois parties.
 
