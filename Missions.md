@@ -16,8 +16,10 @@ Cette mission se divise en trois parties.
 
 **Finale Kraken :** _à détailler_
 
-### Mission #2
-@nikoh85
+### Mission #2 - Mushroom Seashore
+`La côte est constellée d'ossements fossiles et abrite une forêt de champignons fossiles géants`
+
+Cette mission est un compte à rebours avec des tirs à enchaîner :
 
 ### Mission #3
 @manuj85
