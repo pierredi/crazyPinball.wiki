@@ -2,8 +2,9 @@
 
 **Thème**
 ---
-A détailler
+_CrazyPinball Jules Verne's Adventures_
+
 
 **Objectifs principaux**
 ---
-A détailler
+Obtenir les quatre personnages : Capitaine Nemo, Professeur Lidenbrock, Docteur Fergusson et Phileas Fogg
