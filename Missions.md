@@ -19,7 +19,7 @@ Cette mission se divise en trois parties.
 ### Mission #2 - Mushroom Seashore
 _Épisode de Voyage au centre de la Terre_ `L'expédition est arrivée au bord d'une étendue d'eau souterraine qui ressemble à une véritable mer, enfermée dans une caverne aux proportions gigantesques et éclairée par des phénomènes électriques. La côte est constellée d'ossements fossiles et abrite une forêt de champignons fossiles géants`
 
-Cette mission est un compte à rebours de 30 secondes avec des tirs à enchaîner dans l'ordre : Rampe droite, une des cibles de gauche (S, T ou E), rampe gauche, une des cibles du centre (A ou M), , loop central et finir par le retour dans le lanceur. Tous les deux tirs, un bonus de 5 secondes est allouer.
+Cette mission est un compte à rebours de 30 secondes avec des tirs à enchaîner dans l'ordre : Rampe droite, une des cibles de gauche (S, T ou E), rampe gauche, une des cibles du centre (A ou M), , loop central et finir par le retour dans le lanceur. Tous les deux tirs, un bonus de 5 secondes est alloué.
 
 ### Mission #3
 @manuj85
