@@ -8,7 +8,7 @@
 ### Mission #1 - Inside the Sneffels Volcano
 _Épisode de Voyage au centre de la Terre_ `Après avoir descendu la cheminée principale du cratère à l'aide de cordes, l'expédition s'engage dans les profondeurs de la terre`
 
-Cette mission est un compte à rebours de 45 secondes avec des tirs à combiner avec la bille captive. Au début de la mission, tous les tirs principaux sont allumés : deux rampes et trois loops (droite, gauche et central). Entre chaque tir, il faut atteindre la bille captive, qui rajoute cinq secondes au compteur et rallume les tirs restants. La mission prend fin au cinquième tir sur la bille captive.
+Cette mission est un compte à rebours de 30 secondes avec des tirs à combiner avec la bille captive. Au début de la mission, trois tirs principaux sont allumés : deux rampes et le loop central. Entre chaque tir, il faut atteindre la bille captive, qui rajoute cinq secondes au compteur et rallume les tirs restants. La mission prend fin au troisième tir sur la bille captive.
 
 ### Mission #2 - The Mushroom Seashore
 _Épisode de Voyage au centre de la Terre_ `L'expédition est arrivée au bord d'une étendue d'eau souterraine qui ressemble à une véritable mer, enfermée dans une caverne aux proportions gigantesques et éclairée par des phénomènes électriques. La côte est constellée d'ossements fossiles et abrite une forêt de champignons fossiles géants`
