@@ -14,5 +14,15 @@ Selon le sujet de l'histoire, autant d'étapes peuvent être définies pour soit
 
 L'affichage de l'avancée l'histoire est à travailler sur le LCD (_TODO_)
 
+Exemples de bonus pour chaque étape :
+- Bonus x2 + Score
+- Bonus x3 + Combos x2 + Score
+- Bonus x4 + Mission spéciale (multi?)
+- Bonus x5 + Playfield X2 pour 60 secs + Score
+- Bonus x6 + Extraball
+- Bonus x7 + Hurry Up + Combos x3 + Supers x1.5
+- Bonus x8 + Video mode + Score
+- Wizard mode
+
 ### Finale de l'histoire
 _TODO_
