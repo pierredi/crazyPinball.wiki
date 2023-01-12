@@ -12,8 +12,6 @@ Selon le sujet de l'histoire, autant d'étapes peuvent être définies pour soit
 
 `Exemple : à l'issue de la première étape, le playfield est multiplié par 2 pendant 60 secondes, idéal avant de lancer une multi ou une mission`
 
-L'affichage de l'avancée l'histoire est à travailler sur le LCD (_TODO_)
-
 Exemples de bonus pour chaque étape :
 - Bonus x2 + Score
 - Bonus x3 + Combos x2 + Score
