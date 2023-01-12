@@ -10,8 +10,6 @@ Selon la difficulté des tirs, il est possible de classer les switchs et de mult
 
 Selon le sujet de l'histoire, autant d'étapes peuvent être définies pour soit lancer des wizards/missions soit obtenir des bonus.
 
-`Exemple : à l'issue de la première étape, le playfield est multiplié par 2 pendant 60 secondes, idéal avant de lancer une multi ou une mission`
-
 Exemples de bonus pour chaque étape :
 - Bonus x2 + Score
 - Bonus x3 + Combos x2 + Score
