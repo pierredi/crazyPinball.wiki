@@ -1,10 +1,8 @@
 ### Allumer les locks
-Quatre fiches vertes de chaque des rampes ou plusieurs fois la bille captive _à confirmer_
-
-Niveau de difficulté croissant. L'ordre des multibilles est aléatoire _(cf The Mandalorian)_
+Quatre fiches vertes de chaque des rampes L.O.C.K. allume le scoop. Le niveau de difficulté est croissant et l'ordre des multibilles est aléatoire.
 
 ### Bloquer des billes
-Scoop entre les pops - lock virtuel
+Scoop entre les pops - lock virtuel - toutes les multibilles sont à 3 billes.
 
 ### Add a Ball
 Dans le mystery
