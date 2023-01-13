@@ -15,7 +15,7 @@ _Épisode de Voyage au centre de la Terre_ `L'expédition est arrivée au bord d
 
 Cette mission est un compte à rebours de 30 secondes avec des tirs à enchaîner dans l'ordre : Rampe droite, une des cibles de gauche (S, T ou E), rampe gauche, une des cibles du centre (A ou M), , loop central et finir par le retour dans le lanceur. Tous les deux tirs, un bonus de 5 secondes est alloué.
 
-### Mission #3 - Kraken
+### Mission #3 - Lost in the Tunnels
 _Épisode de Voyage au centre de la Terre_ `Quelques jours après, trompé par un embranchement dans la galerie, Axel se retrouve perdu, seul et sans lumière. Ayant repris contact avec Lidenbrock grâce à un phénomène acoustique propice, il se fait guider jusqu'à ses compagnons, mais son trajet se termine par une mauvaise chute.`
 
 Cette mission est un compte à rebours de 30 secondes où il faut enchaîner les deux rampes l'une après l'autre. 
