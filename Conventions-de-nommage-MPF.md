@@ -20,8 +20,7 @@
 *Nommage des modes du jeu*
 ---
 Utilisation d'un préfixe : mission / multi / super / journey. Exemple pour mission :
-* 
-
+* _TODO_
 
 *Nommage des sous répertoires shows des modes*
 ---
