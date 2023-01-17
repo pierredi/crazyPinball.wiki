@@ -20,7 +20,15 @@
 *Nommage des modes du jeu*
 ---
 Utilisation d'un préfixe : mission / multi / super / journey. Exemple pour mission :
-* _TODO_
+* mission_steam_targets
+* mission_steam_machine_easy
+* mission_steam_machine_medium
+* mission_steam_machine_hard
+* mission_scoop_start
+* mission_mushroom
+* mission_volcano
+* mission_tunnels
+* mission_wizard
 
 *Nommage des sous répertoires shows des modes*
 ---
