@@ -28,6 +28,7 @@ Utilisation d'un préfixe : mission / multi / super / journey. Exemple pour miss
 * mission_mushroom
 * mission_volcano
 * mission_tunnels
+* mission_vernes_achievements
 * mission_wizard
 
 *Nommage des sous répertoires shows des modes*
@@ -39,4 +40,6 @@ Utilisation d'un préfixe : mission / multi / super / journey. Exemple pour miss
 
 *Nommage des éléments de configuration des modes*
 ---
-_TODO_
+* events / event_player / 
+* variable_player / show_player / slide_player / widget_player 
+* accruals / counters / timers / shots / shot_profiles / multiballs
