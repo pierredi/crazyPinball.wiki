@@ -17,6 +17,8 @@ Exemples :
 - 3 Loops consécutifs +2
 - 4 Rampes consécutives +2
 - Random mystery award +1
+- Boost Balloon Multiplicateur x3 +2
+...
 
 Selon le sujet de l'histoire, autant d'étapes peuvent être définies pour soit lancer des wizards/missions soit obtenir des bonus.
 
