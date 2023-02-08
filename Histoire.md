@@ -1,12 +1,22 @@
 ### Avancer l'histoire
-Un compteur global sur toute la partie dénombre tous les switchs.
-Il permet de compter une chronologie (unité de temps) ou un trajet (unité de distance) selon le thème et l'histoire racontée.
+Un compteur global sur toute la partie dénombre l'avancement de l'hsitoire.
+Il permet de compter une chronologie en unité de temps (ex : jour).
 
-`Exemple : dans le Roadshow, les "miles" permettent de passer d'une ville à l'autre et allumer les missions`
+Pour avancer les jours il faut réaliser des objectifs.
 
-Selon la difficulté des tirs, il est possible de classer les switchs et de multiplier l'unité pour récompenser les tirs plus difficiles.
-
-`Exemple : pops et autres switchs - 1 unité / target - 2 unités / ramps et loops - 4 unités`
+Exemples :
+- Skill Shots +2 
+- Start Multiball +2 (x3)
+- Award Multiball +5 (x3)
+- Award Wizard Multiball +6
+- Start Mission +2 (x3)
+- Award Mission +5 (x3)
+- Award Wizard Mission +6
+- Start Super Ballon +3 (x5 = Jets / Spinners / Ramps / Loops / Targets)
+- Complete Steam Machine +1 (x3)
+- 3 Loops consécutifs +2
+- 4 Rampes consécutives +2
+- Random mystery award +1
 
 Selon le sujet de l'histoire, autant d'étapes peuvent être définies pour soit lancer des wizards/missions soit obtenir des bonus.
 
