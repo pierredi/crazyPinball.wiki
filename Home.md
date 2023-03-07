@@ -2,7 +2,7 @@
 
 **Thème**
 ---
-_CrazyPinball Jules Verne's Adventures_
+_CrazyPinball Verne's Adventures_
 
 
 **Objectifs principaux**
