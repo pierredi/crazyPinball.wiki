@@ -1,4 +1,8 @@
-## Règles à définir 
-Skill shots / Ball save / Kickback / Mystery / Playfield multiplicateurs / Vidéo mode / Extra Ball / Bonus et multiplicateurs / Secret Combos / Hurry up / Frenzy / Victory laps à la fin de wizards
+## TODO / Règles à définir 
+Skill shots / Kickback  / Playfield multiplicateurs / Vidéo mode / Extra Ball / Bonus et multiplicateurs / Secret Combos / Hurry up / Frenzy / Victory laps à la fin de wizards
+
+## DONE
+Ball save / Mystery
+
 ## Production Artwork
 Dessin plateau / Animation LCD / Sons unitaires / Musiques 
