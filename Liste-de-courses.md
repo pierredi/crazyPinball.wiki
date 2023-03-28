@@ -1,5 +1,5 @@
 ## TODO / Règles à définir 
-Skill shots / Kickback  / Playfield multiplicateurs / Vidéo mode / Extra Ball / Bonus et multiplicateurs / Secret Combos / Hurry up / Frenzy / Victory laps à la fin de wizards
+Skill shots / Kickback  / Playfield multiplicateurs / Vidéo mode / Extra Ball / Bonus et multiplicateurs / Loterie / Secret Combos / Hurry up / Frenzy / Victory laps à la fin de wizards
 
 ## DONE
 Ball save / Mystery
