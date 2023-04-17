@@ -18,7 +18,6 @@ Cette mission est un compte à rebours de 30 secondes avec des tirs à enchaîne
 ### Mission #3 - Lost in the Tunnels
 _Épisode de Voyage au centre de la Terre_ `Quelques jours après, trompé par un embranchement dans la galerie, Axel se retrouve perdu, seul et sans lumière. Ayant repris contact avec Lidenbrock grâce à un phénomène acoustique propice, il se fait guider jusqu'à ses compagnons, mais son trajet se termine par une mauvaise chute.`
 
-Cette mission est un compte à rebours de 30 secondes où il faut enchaîner les deux rampes l'une après l'autre. 
+Cette mission est un compte à rebours de 30 secondes où il faut enchaîner les deux rampes l'une après l'autre. Initier une série de combo sur les rampes, puis dans un timer de 5 secondes, un multiplicateur incrémental s'applique alors sur le score de chaque rampe (ex: 1st combo à 2x, 2nd à 3x, etc).
 
-Flight of Icarus like :
-Shoot alternating lit ramps for 2M (+150K increment for each ramp shot, lit or unlit). Combo ramps on a 5 second timer for incremental multiplied scoring (ex: 1st combo at 2x, 2nd at 3x, etc). The multiplied value is factored in after the 150K increment is added, and shooting the same ramp within the 5-second combo timer will reset that timer. Once you’ve earned the 20M points required to qualify the Soul Shard, you can shoot the bullseye target to end the mode early and light the Soul Shard, or you can “risk it” and play it out like normal.
+Une fois les 20k points obtenus avec les rampes, le dernier tir s'allume sur le loop central. Il peut être obtenu tout de suite ou vous pouvez continuer les rampes au risque de ne pas compléter la mission avant la fin du compte à rebours.
