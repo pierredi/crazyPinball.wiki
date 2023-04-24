@@ -2,10 +2,10 @@
 Quatre fiches vertes de chaque des rampes L.O.C.K. allume le scoop. Le niveau de difficulté est croissant et l'ordre des multibilles est aléatoire.
 
 ### Bloquer des billes
-Scoop entre les pops - lock virtuel - toutes les multibilles sont à 3 billes.
+Scoop de gauche - lock virtuel - toutes les multibilles sont à 3 billes.
 
 ### Add a Ball
-Dans le mystery
+Dans le mystery, s'allume avec les targets du lock durant la multibille
 
 ### Multibille #1 - The Ice Bank
 Tous les tirs sont allumés pour des Jackpots, les réaliser tous une fois permet d'obtenir le  Super JackPot dans la bille captive. Puis tous les tirs se rallument et les valeurs de Jackpots sont doublées, puis triplées, etc...
