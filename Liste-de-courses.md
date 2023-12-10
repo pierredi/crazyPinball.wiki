@@ -1,8 +1,8 @@
 ## TODO / Règles à définir 
-Skill shots / KickSave  / Playfield multiplicateurs / Vidéo mode / Extra Ball / Bonus et multiplicateurs / Hold Bonus / Loterie / Secret Combos / Hurry up / Frenzy / Victory laps à la fin de wizards
+Vidéo mode / Bonus et multiplicateurs / Hold Bonus / Loterie / Hurry up (mission) / Frenzy / Victory laps à la fin de wizards
 
 ## DONE
-Ball save / Mystery
+Ball save / Mystery / Skill shots / KickSave  / Playfield multiplicateurs / Extra Ball / Combos
 
 ## Production Artwork
 Dessin plateau / Animation LCD / Sons unitaires / Musiques 
