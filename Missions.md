@@ -7,7 +7,7 @@ Bille perdue : retour à l'étape 1
 **3eme étape :** Viser le scoop pour déclencher la mission
 Bille perdue : l'étape 3 reste activée
 
-Les missions sont désactivées pendant les multibilles, sauf si elles sont déclenchées avant le démarrage de la multi.
+Les missions sont désactivées pendant les multibilles, sauf si elles sont déclenchées **avant** le démarrage de la multi.
 
 Toutes les missions sont des comptes à rebours de 30 secondes, lorsque le Mystery est allumé, un rajout de 20 secondes est donné systématiquement une fois.
 
