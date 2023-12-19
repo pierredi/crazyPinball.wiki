@@ -1,7 +1,7 @@
 ### Allumer les missions
-**1ere étape :** Allumer les cinq fiches (STEAM) pour activer la machine à vapeur
+**1ere étape :** Faire monter la pression de la vapeur de 0 à 100% en enchaînant les tirs sur la cible STEAM pour activer la machine à vapeur
 
-**2eme étape :** Faire monter la pression de la vapeur de 0 à 100%. De plus en plus dur : première mission faire trois loops, seconde mission, faire une fois les trois loops, troisième mission faire une fois les trois loops et les deux rampes.
+**2eme étape :** Puis activer certains tirs pour allumer la mission, de plus en plus dur : première mission faire trois loops, seconde mission, faire une fois les trois loops, troisième mission faire une fois les trois loops et les deux rampes.
 Bille perdue : retour à l'étape 1
 
 **3eme étape :** Viser le scoop pour déclencher la mission
@@ -24,13 +24,14 @@ Tirs à enchaîner dans l'ordre : Rampe droite, une des cibles de gauche (S, T o
 ### Mission #3 - Lost in the Tunnels
 _Épisode de Voyage au centre de la Terre_ `Quelques jours après, trompé par un embranchement dans la galerie, Axel se retrouve perdu, seul et sans lumière. Ayant repris contact avec Lidenbrock grâce à un phénomène acoustique propice, il se fait guider jusqu'à ses compagnons, mais son trajet se termine par une mauvaise chute.`
 
-Enchaîner les deux rampes l'une après l'autre. Initier une série de combo sur les rampes, puis dans un timer de 5 secondes, un multiplicateur incrémental s'applique alors sur le score de chaque rampe (ex: 1st combo à 2x, 2nd à 3x, etc).
+Enchaîner les deux rampes l'une après l'autre. Initier une série de combo sur les rampes, puis dans un timer de 5 secondes, un multiplicateur incrémental s'applique alors sur le score de chaque rampe (ex: 2e combo à 2x, 3e à 3x, etc).
 
-Une fois les 20k points obtenus avec les rampes, le dernier tir s'allume sur le loop central. Il peut être obtenu tout de suite ou vous pouvez continuer les rampes au risque de ne pas compléter la mission avant la fin du compte à rebours.
+Une fois un score palier (20k) obtenu avec les rampes, le dernier tir s'allume sur le loop central. Il peut être obtenu tout de suite ou vous pouvez continuer les rampes au risque de ne pas compléter la mission avant la fin du compte à rebours.
 
 ### Mission #4 - Deciphering the Runes
 _Épisode de Voyage au centre de la Terre_ `Il y découvre un parchemin codé, rédigé en caractères runiques islandais. Lidenbrock se passionne aussitôt pour ce cryptogramme et tyrannise toute la maison tant qu'il lui résiste. Axel, d'abord peu enthousiaste, se prend peu à peu au jeu et finit par découvrir la clé du message par un coup de chance.`
 
+Tirs à enchaîner dans l'ordre de droite à gauche, par groupe de deux (loop et rampes de droite pour démarrer), un tir fait décaler les tirs suivants allumés jusqu'à l'extrême gauche. La mission s'achève après 6 ou 7 tirs obtenus avant l'issue du compte à rebours.
 
 ### Mission #5 - TODO - Long neck marine dinosaurs
 
