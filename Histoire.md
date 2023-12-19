@@ -11,7 +11,7 @@ Pour avancer les jours il faut réaliser des objectifs :
 - Start Mission +2 (x6 mission)
 - Award Mission +5 (x6 mission)
 - Award Wizard Mission +6
-- Start Super Ballon +2 (x5 super)
+- Start Super Ballon +2 (x5 super x 3 or more balls)
 - Random mystery award +1
 - Lanes complete with outlaneball save already lit + 1
 - Complete Steam Machine +1 _todo_
