@@ -2,8 +2,12 @@
 **1ere étape :** Allumer les cinq fiches (STEAM) pour activer la machine à vapeur
 
 **2eme étape :** Faire monter la pression de la vapeur de 0 à 100%. De plus en plus dur : première mission faire trois loops, seconde mission, faire une fois les trois loops, troisième mission faire une fois les trois loops et les deux rampes.
+Bille perdue : retour à l'étape 1
 
 **3eme étape :** Viser le scoop pour déclencher la mission
+Bille perdue : l'étape 3 reste activée
+
+Les missions sont désactivées pendant les multibilles, sauf si elles sont déclenchées avant le démarrage de la multi.
 
 ### Mission #1 - Inside the Sneffels Volcano
 _Épisode de Voyage au centre de la Terre_ `Après avoir descendu la cheminée principale du cratère à l'aide de cordes, l'expédition s'engage dans les profondeurs de la terre`
