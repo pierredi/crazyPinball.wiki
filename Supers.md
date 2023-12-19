@@ -1,6 +1,6 @@
 Tous les compteurs de Super sont **ré initialisés** à chaque bille.
 
-**Dans la même bille, activer tous les supers** donne une extraball et permet d'enclencher la finale Supers dans le scoop central
+**Dans la même bille, activer tous les supers** donne une extraball et permet d'enclencher la finale Supers dans le scoop central.
 
 A chaque activation d'un Super un **Jackpot est disponible dans la bille captive** et sa valeur est multiplié à chaque Super.
 
