@@ -25,3 +25,12 @@ _Épisode de Voyage au centre de la Terre_ `Quelques jours après, trompé par u
 Cette mission est un compte à rebours de 30 secondes où il faut enchaîner les deux rampes l'une après l'autre. Initier une série de combo sur les rampes, puis dans un timer de 5 secondes, un multiplicateur incrémental s'applique alors sur le score de chaque rampe (ex: 1st combo à 2x, 2nd à 3x, etc).
 
 Une fois les 20k points obtenus avec les rampes, le dernier tir s'allume sur le loop central. Il peut être obtenu tout de suite ou vous pouvez continuer les rampes au risque de ne pas compléter la mission avant la fin du compte à rebours.
+
+### Mission #4 - Deciphering the Runes
+_Épisode de Voyage au centre de la Terre_ `Il y découvre un parchemin codé, rédigé en caractères runiques islandais. Lidenbrock se passionne aussitôt pour ce cryptogramme et tyrannise toute la maison tant qu'il lui résiste. Axel, d'abord peu enthousiaste, se prend peu à peu au jeu et finit par découvrir la clé du message par un coup de chance.`
+
+
+### Mission #5 - TODO - Long neck marine dinosaurs
+
+### Mission #6 - TODO - The timekeeper
+
