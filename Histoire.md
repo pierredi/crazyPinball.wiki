@@ -17,20 +17,19 @@ Exemples :
 - 3 Loops consécutifs +2
 - 4 Rampes consécutives +2
 - Random mystery award +1
-- Boost Balloon Multiplicateur x3 +2
 ...
 
 Selon le sujet de l'histoire, autant d'étapes peuvent être définies pour soit lancer des wizards/missions soit obtenir des bonus.
 
 Exemples de bonus pour chaque étape :
-- Bonus x2 + Score
-- Bonus x3 + Combos x2 + Score
-- Mission spéciale (multi?)
-- Bonus x4 + Playfield X2 pour 60 secs + Score
-- Extraball
-- Bonus x5 + Hurry Up + Combos x3 + Supers x1.5
-- Video mode + Score
-- Wizard mode
+- +1x Bonus + Score
+- +1x Bonus + Score + Combos x2
+- +1x Bonus + Score + Mission spéciale (multi/frenzy?)
+- +1x Bonus + Score + Outlane ballsave
+- +1x Bonus + Score + Extraball
+- +1x Bonus + Score + Playfield X2 pour 45 secs
+- +1x Bonus + Score + Video mode
+- +1x Bonus + Score + Wizard mode
 
 ### Finale de l'histoire
 _TODO_
