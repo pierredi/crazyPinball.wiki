@@ -9,7 +9,7 @@ Bille perdue : l'étape 3 reste activée
 
 Les missions sont désactivées pendant les multibilles, sauf si elles sont déclenchées **avant** le démarrage de la multi.
 
-Toutes les missions sont des comptes à rebours de 30 secondes, lorsque le Mystery est allumé, un rajout de 20 secondes est donné systématiquement une fois.
+Toutes les missions sont des **comptes à rebours de 30 secondes**, lorsque le Mystery est allumé, un rajout de 20 secondes est donné systématiquement une fois.
 
 ### Mission #1 - Inside the Sneffels Volcano
 _Épisode de Voyage au centre de la Terre_ `Après avoir descendu la cheminée principale du cratère à l'aide de cordes, l'expédition s'engage dans les profondeurs de la terre`
