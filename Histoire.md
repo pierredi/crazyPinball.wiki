@@ -15,8 +15,7 @@ Pour avancer les jours il faut réaliser des objectifs :
 - Random mystery award +1
 - Lanes complete with outlaneball save already lit + 1
 - Complete Steam Machine +1 _todo_
-- 3 Loops consécutifs +2 _todo_
-- 4 Rampes consécutives +2 _todo_
+- 3 upper loops consécutifs +2 _todo_
 ...
 
 Selon le sujet de l'histoire, autant d'étapes peuvent être définies pour soit lancer des wizards/missions soit obtenir des bonus.
