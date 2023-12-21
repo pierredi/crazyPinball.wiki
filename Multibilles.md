@@ -1,11 +1,15 @@
 ### Allumer les locks
-Quatre fiches vertes de chaque des rampes L.O.C.K. allume le scoop. Le niveau de difficulté est croissant. L'ordre des multibilles est fixe.
+Quatre fiches vertes de chaque des rampes L.O.C.K. allume le scoop. Le niveau de difficulté est croissant.
 
 ### Bloquer des billes et lancer la multibille.
-Scoop de gauche - lock virtuel - 3 billes bloquées déclenchent la multibille. Si une mission est lancée avant, mission et multibille se cumulent.
+Scoop de gauche - lock virtuel - 3 billes bloquées déclenchent la multibille.
+
+L'ordre des multibilles est fixe.
+
+Si une mission est lancée avant, mission et multibille se cumulent.
 
 ### Add a Ball
-Dans le mystery lorsqu'il est allumé, il est donnés
+Dans le mystery lorsqu'il est allumé, le add-a-ball est donné une seule fois.
 
 ### Multibille #1 - The Ice Bank
 A trois billes, six tirs (deux rampes et quatre loops) sont allumés pour des Jackpots, les réaliser tous une fois permet d'allumer le  Super JackPot dans le scoop central qui valide la multi. Puis tous les tirs se rallument et les valeurs de Jackpots sont doublées, puis triplées, etc...
