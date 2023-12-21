@@ -9,3 +9,5 @@
 [Multibilles](https://github.com/pierredi/crazyPinball/wiki/Multibilles)
 
 [Supers](https://github.com/pierredi/crazyPinball/wiki/Supers)
+
+[Liste de courses] (https://github.com/pierredi/crazyPinball/wiki/Liste-de-courses)
