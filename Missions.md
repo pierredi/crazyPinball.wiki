@@ -41,7 +41,7 @@ Un des six tirs (4 loops / 2 rampes) s'allume aléatoirement, obtenir ce tir all
 ### Mission #6 - The timekeeper
 _Épisode de Voyage au centre de la Terre_ `à rédiger`
 
-Le loop central lance un hurry-up avec un montant dégressif jusqu'à un score minimal, la valeur de ce score lorsque le tir sur le loop central est obtenu permet d'allumer les quatre tirs (2 loops / 2 rampes) avec ce score, la mission se termine après obtention de ces quatre tir et un tir final dans le scoop.
+Le loop central lance un hurry-up avec un montant dégressif jusqu'à un score minimal, obtenir ce tir permet d'allumer les quatre tirs (2 loops / 2 rampes) avec la valeur du score du hurry-up, la mission se termine après obtention de ces quatre tir et d'un tir final dans le scoop.
 
 ### Finale des Missions
 _TODO_
