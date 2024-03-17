@@ -1,1 +1,1 @@
-(c) 2024 - Association CrazyFLIP Challans
+(c) 2024 - Association CrazyFlip Challans
