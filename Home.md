@@ -2,7 +2,7 @@
 
 **Thème**
 ---
-_CrazyPinball Verne's Adventures_
+_Steam Machine a CrazyPinball Verne's Adventure_
 
 
 **Objectifs principaux**
