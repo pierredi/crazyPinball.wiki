@@ -1,5 +1,5 @@
 ### Règles générales
 ---
-![Règles](https://user-images.githubusercontent.com/109021384/178730571-fb359b82-51c0-43e0-8a93-210cb16a606a.png)
+![Règles](https://github.com/pierredi/crazyPinball/assets/109021384/7ba166bf-e127-4b5b-acdb-d2f5c698c295)
 
 Terminer les multibilles, les missions, les supers et l'histoire permet d'activer le Wizard Mode de la mission principale.
