@@ -19,7 +19,7 @@ Tirs à combiner avec la bille captive : Au début de la mission, trois tirs pri
 ### Mission #2 - The Mushroom Seashore
 _Épisode de Voyage au centre de la Terre_ `L'expédition est arrivée au bord d'une étendue d'eau souterraine qui ressemble à une véritable mer, enfermée dans une caverne aux proportions gigantesques et éclairée par des phénomènes électriques. La côte est constellée d'ossements fossiles et abrite une forêt de champignons fossiles géants`
 
-Tirs à enchaîner dans l'ordre : Rampe droite, la cible STEAM, rampe gauche, la cible STEAM, loop central, à nouveau la cible STEAM, et finir par le retour dans le lanceur. Tous les deux tirs, un bonus de 5 secondes est alloué.
+Tirs à enchaîner dans l'ordre : Rampe droite, la cible STEAM, rampe gauche, la cible STEAM, loop central et finir par le retour dans le lanceur. Tous les deux tirs, un bonus de 5 secondes est alloué.
 
 ### Mission #3 - Lost in the Tunnels
 _Épisode de Voyage au centre de la Terre_ `Quelques jours après, trompé par un embranchement dans la galerie, Axel se retrouve perdu, seul et sans lumière. Ayant repris contact avec Lidenbrock grâce à un phénomène acoustique propice, il se fait guider jusqu'à ses compagnons, mais son trajet se termine par une mauvaise chute.`
