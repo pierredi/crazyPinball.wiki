@@ -1,6 +1,6 @@
 ## Supers
 
-Inspiration Cyborg MB (IM) & Friday Challenge du RS2.0 : 3 billes MB / hits : jets, spinners, ramps, loops, targets / super JP : captive ball/ add a ball pour monter à 5 billes MB
+Inspiration Cyborg MB (IM) & Friday Challenge du RS2.0 https://tiltforums.com/t/iron-maiden-pinball-rulesheet/3787#heading--cyborgmb / 3 billes MB / hits : jets, spinners, ramps, loops, targets / super JP : captive ball/ add a ball pour monter à 5 billes MB
 
 ## Histoire
 
