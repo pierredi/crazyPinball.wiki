@@ -14,6 +14,6 @@ Inspiration Thanos Attack! (AIQ) https://tiltforums.com/t/avengers-infinity-ques
 
 Inspiration We’re Ready To Believe You! (GB) https://tiltforums.com/t/ghostbusters-pinball-rulesheet/1358 / 4 billes MB + Timed based
 
-# To the Moon - Wizard Final
+## To the Moon - Wizard Final
 
 _TODO_
