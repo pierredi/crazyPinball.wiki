@@ -1,9 +1,8 @@
 ## TODO / Règles à définir 
-Ajout du GI / Séquence d'upper loops / Bonus et multiplicateurs / Hold Bonus / Loterie / Victory laps à la fin de wizards / Vidéo mode
+Séquence d'upper loops / Victory laps à la fin de wizards / Vidéo mode / Carrousel du choix des musiques à la 1ere bille / Loterie
 
 ## DONE
-Ball save / Mystery / Skill shots / Outlane ballsave  / Playfield multiplicateurs / Extra Ball / Combos / Multiplayers display / High Scores /
-Niveau difficulté targets lock / Hurry up (mission) / Frenzy (mission bonus histoire)
+Ajout du GI / Ball save / Mystery / Skill shots / Outlane ballsave  / Playfield multiplicateurs / Extra Ball / Combos / Multiplayers display / High Scores / Niveau difficulté targets lock / Hurry up (mission) / Frenzy (mission bonus histoire) / Bonus et multiplicateurs / Hold Bonus
 
 ## Production Artwork
-Dessin plateau / Animation LCD / Sons unitaires / Musiques 
+Animation LCD / Sons unitaires / Musiques 
