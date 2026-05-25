@@ -1,4 +1,0 @@
-En vrac, pour mémo :
-- pc du début puis pc dans le flip
-- montée de version mpf 0.57 vers 0.80-dev
-- préparation des règles
