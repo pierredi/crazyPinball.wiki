@@ -12,3 +12,4 @@ En vrac, pour mémo :
 * showcreator
 * dédoubler les images drive et pc local
 * les clins d'oeils aux WPC
+* les mouvements de bouches
