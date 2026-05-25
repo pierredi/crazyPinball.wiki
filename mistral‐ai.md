@@ -11,3 +11,4 @@ En vrac, pour mémo :
 * la tracklist de grooves
 * showcreator
 * dédoubler les images drive et pc local
+* les clins d'oeils aux WPC
