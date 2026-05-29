@@ -32,6 +32,7 @@ La machine est presque terminée, il me reste à faire une nouvelle version du t
 Image du flip.
 
 Les modifications majeures :
+* La P-ROC et le PC dans le fronton
 * Grand écran LCD 17' dans le fronton
 * Remplacement du toy radio rouge en plastique à droite au dessus des bumpers par un mini écran LCD 5'
 * Lance bille automatique (Auto Launch Assembly) pour les multi et le ball save
