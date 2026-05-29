@@ -1,4 +1,4 @@
-échanges avec mistral ai pour mes posts rs2.0
+Échanges avec mistral ai pour mes posts rs2.0
 
 En vrac, pour mémo :
 
@@ -14,7 +14,7 @@ En vrac, pour mémo :
 * les clins d'oeils aux WPC
 * les mouvements de bouches
 
-[Prologue] The Road Show 2.0 Project: Origins, Goals & Challenges
+### [Prologue] The Road Show 2.0 Project: Origins, Goals & Challenges
 
 Bonjour à tous,
 
