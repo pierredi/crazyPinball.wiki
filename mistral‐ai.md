@@ -13,6 +13,7 @@ En vrac, pour mémo :
 * dédoubler les images drive et pc local
 * les clins d'oeils aux WPC
 * les mouvements de bouches
+* trouver des amateurs pour un portage en VPX !
 
 ### [Prologue] The Road Show 2.0 Project: Origins, Goals & Challenges
 
