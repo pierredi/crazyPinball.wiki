@@ -27,7 +27,9 @@ J'ai donc commandé une carte  P-ROC (Pinball – Remote Operations Controller /
 
 Depuis le début d'année dernière 2025, nous avons travaillé à la définition des règles, le code complet avec MPF, les ajustements et modification sur la machine et surtout des heures et des heures de tests ! Je compte vous présenter tout ça au travers de ce thread, en plusieurs fois bien sûr.
 
-La machine est presque terminée, il me reste à faire une nouvelle version du translite, finaliser les nouveaux décals et les poser. Le code est en version 0.95, seule la grande finale wizard n'est pas encore réalisée.
+La machine est presque terminée, il me reste à faire une nouvelle version du translite, finaliser les nouveaux décals et les poser. Le code est en version 0.95, seule la grande finale wizard n'est pas encore réalisée. 
+
+Mon rêve serait de trouver une ou des personnes motivés pour m'aider dans le portage de cette nouvelle version sur VPX, si l'aventure vous tente n'hésitez pas à me contacter !
 
 Image du flip.
 
