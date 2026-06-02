@@ -2,20 +2,20 @@
 
 En vrac, pour mémo :
 
-* pc du début puis pc dans le flip
-* les IA gen
-* montée de version mpf 0.57 vers 0.80-dev
-* préparation des règles
-* penser au draw.io en complément des règles sur tiltforums
-* les voix avec elevenlabs
-* la tracklist de grooves
-* showcreator
-* dédoubler les images drive et pc local
-* les clins d'oeils aux WPC
-* les mouvements de bouches
-* trouver des amateurs pour un portage en VPX !
+* pc du début puis pc dans le flip (2)
+* les IA gen (4.5.6.)
+* montée de version mpf 0.57 vers 0.80-dev (2.)
+* préparation des règles (?)
+* penser au draw.io en complément des règles sur tiltforums (0.)
+* les voix avec elevenlabs (5.)
+* la tracklist de grooves (5.)
+* showcreator (?)
+* dédoubler les images drive et pc local (?)
+* les clins d'oeils aux WPC (?)
+* les mouvements de bouches (5.)
+* trouver des amateurs pour un portage en VPX ! (0.)
 
-### [Prologue] The Road Show 2.0 Project: Origins, Goals & Challenges
+### [1. Prologue] The Road Show 2.0 Project: Origins, Goals & Challenges
 
 Bonjour à tous,
 
@@ -55,3 +55,15 @@ Les règles en images : image des fichiers draw.io
 Et puisqu'une démonstration vaudra toujours mieux qu'un long discours vous pouvez voir à quoi ressemble le gameplay sur cette video youtube : 
 
 Rester brancher sur mes posts pour connaître la suite en détails de ce projet de création.
+
+### [2. Hardware] Installing the Proc & MPF Configuration for Road Show 2.0
+
+### [3. Mechanics] The Auto-Launcher Plunger System & new Lockbar with Button
+
+### [4. Displays] Main Display, Mini LCD & DMD Integration
+
+### [5. Audio] Sound System: Speakers, Effects & Music
+
+### [6. Artwork] Translite and Decals Design
+
+### [7. WIP] What’s Next for Road Show 2.0?
