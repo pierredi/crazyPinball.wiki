@@ -40,6 +40,14 @@ Les modifications majeures :
 * Lance bille automatique (Auto Launch Assembly) pour les multibilles et le ball save
 * Changement de la lockbar et ajout d'un bouton action sur celle-ci
 
+Le nouveau thème : Partez en road trip à travers les États-Unis, de New York à San Francisco, accomplissant des missions urbaines, des défis quotidiens et des modes multi-billes pour aider Red & Ted à retrouver leur légendaire Bulldozer et obtenir la récompense ultime.
+
+Les personnages :
+* Ted Bulldozer operator
+* Red The Boss!
+* Cab Taxi Driver
+* Bob Financier
+
 J'ai posté les règles complètes sur le site tiltforums ici : 
 
 Les règles en images : image des fichiers draw.io
