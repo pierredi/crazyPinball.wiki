@@ -6,14 +6,14 @@ En vrac, pour mémo :
 * les IA gen (4.5.6.)
 * montée de version mpf 0.57 vers 0.80-dev (2.)
 * préparation des règles (?)
-* penser au draw.io en complément des règles sur tiltforums (0.)
+* penser au draw.io en complément des règles sur tiltforums (1.)
 * les voix avec elevenlabs (5.)
 * la tracklist de grooves (5.)
 * showcreator (?)
 * dédoubler les images drive et pc local (?)
 * les clins d'oeils aux WPC (?)
 * les mouvements de bouches (5.)
-* trouver des amateurs pour un portage en VPX ! (0.)
+* trouver des amateurs pour un portage en VPX ! (1.)
 
 ### [1. Prologue] The Road Show 2.0 Project: Origins, Goals & Challenges
 
