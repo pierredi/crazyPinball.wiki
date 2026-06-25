@@ -12,7 +12,7 @@ Une seule bille - Inspiration Thanos Attack! (AIQ) https://tiltforums.com/t/aven
 
 ## Multibilles
 
-Une seule bille - Inspiration We’re Ready To Believe You! (GB) https://tiltforums.com/t/ghostbusters-pinball-rulesheet/1358 / 4 billes MB + Timed based
+Inspiration We’re Ready To Believe You! (GB) https://tiltforums.com/t/ghostbusters-pinball-rulesheet/1358 / 4 billes MB + Timed based
 
 ## To the Moon - Wizard Final
 
