@@ -1,7 +1,7 @@
 Bonus possibles au mystery :
 
 * award_1: Bonus X
-* award_2: Advance journey
+* award_2: Advance journey +1
 * award_3: Outlane ball save
 * award_4: Big score 10 000
 * award_5: Extra ball
@@ -9,5 +9,5 @@ Bonus possibles au mystery :
 * award multi : Addaball
 * award mission : Addtime
 * award multimission : Addaball or Addtime
-* _TODO_ : ajout mystery pour light lock / light mission / start multi / start mission
-* _TODO_ : ajout mystery pour advance spinner value / hold bonus / jackpot value multiplier / longer timers / 30 sec. ball save
+* _TODO_ : ajout mystery pour 2x_combos / advance journey +3 / light 2x pf / hold bonus / donne un super / hurry up / moon loop (~million+)
+* _TODO_ : ajout mystery extended mb / add tilt warning
