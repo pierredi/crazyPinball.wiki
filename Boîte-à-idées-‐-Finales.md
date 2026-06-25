@@ -4,15 +4,15 @@ Inspiration Cyborg MB (IM) & Friday Challenge du RS2.0 https://tiltforums.com/t/
 
 ## Histoire
 
-Inspiration Royal Madness (MM) https://gamefaqs.gamespot.com/pinball/915940-medieval-madness/faqs/1454  / Timed based
+Une seule bille - Inspiration Royal Madness (MM) https://gamefaqs.gamespot.com/pinball/915940-medieval-madness/faqs/1454  / Timed based
 
 ## Missions
 
-Inspiration Thanos Attack! (AIQ) https://tiltforums.com/t/avengers-infinity-quest-rulesheet/6740#heading--thanosattacks / Timed based
+Une seule bille - Inspiration Thanos Attack! (AIQ) https://tiltforums.com/t/avengers-infinity-quest-rulesheet/6740#heading--thanosattacks / Timed based
 
 ## Multibilles
 
-Inspiration We’re Ready To Believe You! (GB) https://tiltforums.com/t/ghostbusters-pinball-rulesheet/1358 / 4 billes MB + Timed based
+Une seule bille - Inspiration We’re Ready To Believe You! (GB) https://tiltforums.com/t/ghostbusters-pinball-rulesheet/1358 / 4 billes MB + Timed based
 
 ## To the Moon - Wizard Final
 
