@@ -1,6 +1,5 @@
-* Nombre de switches x coefficient
-* Nombre de missions x coefficient
-* Nombre de multi x coefficient
-* Nombre de cités voyagées x coefficient
+* Nombre de switches x 500
+* Nombre de scoop x 50,000
+* Nombre de jours voyagées x 40,000
 
-BONUS Multiplicateur (5 à 7 max _à définir_)
+BONUS Multiplicateurs : 6 max puis une extraball
