@@ -58,6 +58,15 @@ Rester brancher sur mes posts pour connaître la suite en détails de ce projet 
 
 ### [2. Hardware] Installing the Proc & MPF Configuration for Road Show 2.0
 
+Commande de la carte PROC
+Installation à la place de la CPU WPC d'origine, raccordé à la driver et fliptronic
+Tests sous Linux et sous Windows OK / PC à l’extérieur du flip dans un premier temps
+Choix de Linux à terme
+Configuration rapide de MPF
+Problème sur l'extension drivers, 3 flashers ne sont pas pilotés par le software
+choix du passage en MPF 0.80
+Conservation du DMD
+
 ### [3. Mechanics] The Auto-Launcher Plunger System & new Lockbar with Button
 
 ### [4. Displays] Main Display, Mini LCD & DMD Integration
