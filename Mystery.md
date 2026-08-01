@@ -9,5 +9,5 @@ Bonus possibles au mystery :
 * award multi : Addaball
 * award mission : Addtime
 * award multimission : Addaball or Addtime
-* _TODO_ : ajout mystery pour 2x_combos / advance journey +3 / light 2x pf / hold bonus / donne un super / hurry up / moon loop (~million+)
+* _TODO_ : ajout mystery pour 2x_combos / advance journey +3 / light 2x pf / hold bonus (remplace award_1?) / donne un super / hurry up / moon loop (~million+)
 * _TODO_ : ajout mystery extended mb / add tilt warning
