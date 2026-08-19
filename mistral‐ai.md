@@ -83,7 +83,7 @@ Deux avantages indéniables grâce à cet ajout mécanique : le ball save automa
 
 Mais ou vais-je bien pouvoir prendre du voltage pour alimenter la bobine du lanceur automatique ? Et bien le plus loin possible, je suis aller chercher la tension électrique depuis le knocker qui était en haut à gauche de la backbox de la caisse !
 
-Pour tester tout ça, j'ai alors récupérer le lanceur d'un de mes Stern que j'avais à la maison à l'époque : un modèle SAM, The Walking dead. Et figurez vous que je me suis rendu compte que c'était exactement la même référence de bobines, incroyables, je n'ai donc même pas eu à changer la bobine du knocker pour la réutiliser telle quelle. 
+Pour tester tout ça, j'ai alors récupérer le lanceur d'un de mes Stern que j'avais à la maison à l'époque : un modèle SAM, The Walking dead. Et figurez vous que je me suis rendu compte que c'était exactement la même référence de bobines (AE-23-800), incroyable non ?
 
 Quelques heures plus tard, le lanceur était installé et branché dans le Roadshow, un petit configuration de MPF pour lui dire que c'est désormais la coil du knocker qui fait office d'auto launcher et le tour est joué, à nous le ball save et les multibilles.
 
