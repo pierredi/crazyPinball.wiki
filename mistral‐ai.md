@@ -76,6 +76,19 @@ Conservation du DMD
 
 ### [3. Mechanics] The Auto-Launcher Plunger System & new Lockbar with Button
 
+Une modification majeure de la machine a constitué à intégrer un lanceur automatique (côté droit car il y a deux lanceur sur le Roadshow).
+Nous y sommes habitués car toutes les machines en possèdent un depuis la fin des années 90 mais ce n'était pas encore le cas en 1994, date de sortie de ce modèle.
+
+Deux avantages indéniables grâce à cet ajout mécanique : le ball save automatique (single et multibilles) et pouvoir se passer de locks physiques pour les multibilles. Grâce à mécanismes, nous avons pu caler pas moins de 7 multibilles dans la course à travers les états unis, et avec les wizards mode : riot, friday's challenge et la grande finale, le nombre de MB monte à une dizaine !
+
+Mais ou vais-je bien pouvoir prendre du voltage pour alimenter la bobine du lanceur automatique ? Et bien le plus loin possible, je suis aller chercher la tension électrique depuis le knocker qui était en haut à gauche de la backbox de la caisse !
+
+Pour tester tout ça, j'ai alors récupérer le lanceur d'un de mes Stern que j'avais à la maison à l'époque : un modèle SAM, The Walking dead.
+
+Quelques heures plus tard, le lanceur était installé et branché dans le Roadshow, un petit configuration de MPF pour lui dire que c'est désormais la coil du knocker qui fait office d'auto launcher et le tour est joué, à nous le ball save et les multibilles.
+
+
+
 ### [4. Displays] Main Display, Mini LCD & DMD Integration
 
 ### [5. Audio] Sound System: Speakers, Effects & Music
