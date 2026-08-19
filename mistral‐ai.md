@@ -87,7 +87,13 @@ Pour tester tout ça, j'ai alors récupérer le lanceur d'un de mes Stern que j'
 
 Quelques heures plus tard, le lanceur était installé et branché dans le Roadshow, un petit configuration de MPF pour lui dire que c'est désormais la coil du knocker qui fait office d'auto launcher et le tour est joué, à nous le ball save et les multibilles.
 
+Pour donner un coup de jeune supplémentaire, j'ai aussi décidé de rajouter une nouvelle lockbar avec un action button. Là encore, difficile de passer à côté de cette feature sur un flipper moderne, c'est tout de même très pratique dès lors qu'il faut faire activer la sélection d'un choix par le joueur dans les règles du jeu, et c'est tout à fait ce dont nous avions besoin pour le choix des villes à travers les états unis : missions ou multibilles, ou encore pour le choix des perks sur certaines des villes qui donnent des bonus pour le reste de la partie.
 
+Je n'avais pas envie de me lancer dans le perçage d'un trou dans une lockbar existante, et me suis rapidement tourner vers un achat d'une lockbar neuve, et donc aussi d'un porte lockbar. Pour ce dernier, la taille est standard, il faut bien sûr prendre un modèle pour pouvoir poser le switch sous le bouton, par contre, pas facile de trouver une Lockdown Bar widebody. Heureusement JJP a eu la bonne idée de faire un flipper de ce type avec des dimensions équivalentes à celles de bally/williams avec le modèle The Hobbit.
+
+Je me suis donc procurer ce modèle et un Lockdown Bar Receiver Assembly puis installé ces nouveaux élément dans le cabinet du flipper. A nouveau, j'ai eu besoin de récupérer un switch existant pour pouvoir le placer sous le boutton Action, mais ici j'ai rapidement trouvé le Extra Ball Buy-in Button à droite du cabinet, et quelques fils dérivés m'ont permis de récupérer les contacts du switch et la lumière associée. A nouveau, le tour était joué.
+
+Voilà pour les modifications mécanique, j'espère que ça pourra servir si à l'avenir il vous prend l'envie de vous lancer dans l'aventure d'une remake 2.0. Restez à l'affue pour les prochains posts. Bye !
 
 ### [4. Displays] Main Display, Mini LCD & DMD Integration
 
