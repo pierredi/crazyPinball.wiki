@@ -2,8 +2,8 @@
 
 En vrac, pour mémo :
 
-* pc du début puis pc dans le flip (2)
 * les IA gen (4.5.6.)
+* pc du début puis pc dans le flip (2)
 * montée de version mpf 0.57 vers 0.80-dev (2.)
 * préparation des règles (?)
 * penser au draw.io en complément des règles sur tiltforums (1.)
@@ -96,6 +96,14 @@ Je me suis donc procurer ce modèle et un Lockdown Bar Receiver Assembly puis in
 Voilà pour les modifications mécanique, j'espère que ça pourra servir si à l'avenir il vous prend l'envie de vous lancer dans l'aventure d'une remake 2.0. Restez à l'affue pour les prochains posts. Bye !
 
 ### [4. Displays] Main Display, Mini LCD & DMD Integration
+
+Rajout d'un écran LCD 17'' accroché au panel en bois du GI du fronton
+Suppression de la radio rouge en plastique et ajout d'un mini LCD 8''
+Slides et Widgets avec intégration de MPF GMC
+les IA gen - Midjourney - 7 (mai 2025) + videos (juin 2025) / Nano Banana 2 (fevrier 2026)
+Création des personnages / idéation avec d'autres IA gen, ex : les perks
+Les clins d'oeils aux WPC
+Le cas particulier du DMD
 
 ### [5. Audio] Sound System: Speakers, Effects & Music
 
