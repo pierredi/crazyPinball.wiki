@@ -98,11 +98,17 @@ Voilà pour les modifications mécanique, j'espère que ça pourra servir si à 
 ### [4. Displays] Main Display, Mini LCD & DMD Integration
 
 Rajout d'un écran LCD 17'' accroché au panel en bois du GI du fronton
+
 Suppression de la radio rouge en plastique et ajout d'un mini LCD 8''
+
 Slides et Widgets avec intégration de MPF GMC
+
 les IA gen - Midjourney - 7 (mai 2025) + videos (juin 2025) / Nano Banana 2 (fevrier 2026)
+
 Création des personnages / idéation avec d'autres IA gen, ex : les perks
+
 Les clins d'oeils aux WPC
+
 Le cas particulier du DMD
 
 ### [5. Audio] Sound System: Speakers, Effects & Music
