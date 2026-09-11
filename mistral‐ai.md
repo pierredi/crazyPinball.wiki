@@ -101,7 +101,7 @@ Rajout d'un écran LCD 17'' accroché au panel en bois du GI du fronton
 
 Suppression de la radio rouge en plastique et ajout d'un mini LCD 8''
 
-Slides et Widgets avec intégration de MPF GMC
+Slides et Widgets avec intégration de MPF GMC - Animations !
 
 les IA gen - Midjourney - 7 (mai 2025) + videos (juin 2025) / Nano Banana 2 (fevrier 2026)
 
