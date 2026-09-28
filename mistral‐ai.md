@@ -105,9 +105,9 @@ Branché sur ce PC, l'objectif pour nous a été de démarrer un design moderne 
 
 Et comme c'est la mode également actuellement, nous avons rajouté une petit écran sur le plateau (Funhouse and Fishtales remake en ont aussi un). C'est à la place de la radio rouge en plastique, au dessus des bumpers à droite du plateau, que viendra se loger le petit écran LCD 8''.
 
-Incontournables depuis quelques temps déjà, les IAgen (text2image) permettent de donner vie à vos créations graphiques les plus folles. J'ai démarré par la création des nouveaux personnages et de l’univers du Roadshow 2.0 avec le logiciel de Midjourney (version 7 en mai 2025) et rapidement je suis passé au moteur de videos sur ce même site (juin 2025). Et quelques mois plus tard (fevrier 2026), j'ai complété les créations avec le logiciel de Google : Nano Banana 2 
+Incontournables depuis quelques temps déjà, les IAgen (text2image) permettent de donner vie à vos créations graphiques les plus folles. J'ai démarré par la création des nouveaux personnages et de l’univers du Roadshow 2.0 avec le logiciel de Midjourney (version 7 en mai 2025) et rapidement je suis passé au moteur de vidéos sur ce même site (juin 2025). Quelques mois plus tard (fevrier 2026), j'ai complété les créations avec le logiciel de Google : Nano Banana 2 qui offre de grandes capacité d'éditions.
 
-Création des personnages / idéation avec d'autres IA gen, ex : les perks
+D'autres LLM peuvent alors être utilisés pour augmenter le processus d'idéation. Par exemple, la création de visuels dédiés au bonus perk obtenus dans 4 des villes (boost Jackpot, add-a-ball on action button, add ball save timer...) permet d'obtenir des images très intéressantes.
 
 Slides et Widgets avec intégration de MPF GMC - Animations !
 
