@@ -97,9 +97,10 @@ Voilà pour les modifications mécanique, j'espère que ça pourra servir si à 
 
 ### [4. Displays] PC dans la backbox, Main Display, Mini LCD & DMD Integration
 
-Choix du mini PC : Nipogi 16GB RAM Intel N95 with dual screen 
+A l'heure du choix du mini PC, j'ai choisi de partir sur les petits modèles de chez Nipogi (Intel N95/16GB RAM) avec deux sorties écrans (HDMI et Displayport), c'est beaucoup trop puissant pour faire juste tourner Godot+MPF mais j'ai tout de même un peu utilisé les outils de dev comme VS code c'est pratique. Un PC récent de ce type là permet aussi de démarrer rapidement, avec une distribution LUbuntu, et le lancement automatique de Godot+MPF au démarrage, il faut compter une ou deux minutes pour pouvoir lancer une partie au power up, ce qui reste de bonne facture par rapport à un flip moderne comme un SPIKE ou JJP.
 
-Rajout d'un écran LCD 17'' accroché au panel en bois du GI du fronton
+Branché sur ce PC, l'objectif pour nous a été de démarrer un design moderne de display avec un écran LCD 17''.
+Accroché au panel en bois du GI du fronton et la création d'un nouveau translite dédié, nous avons pu partir sur une reconception complète de l'univers Roadshow 2.0 avec ces personnages et son histoire. Nous y reviendrons.
 
 Suppression de la radio rouge en plastique et ajout d'un mini LCD 8''
 
