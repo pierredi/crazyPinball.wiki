@@ -95,7 +95,9 @@ Je me suis donc procurer ce modèle et un Lockdown Bar Receiver Assembly puis in
 
 Voilà pour les modifications mécanique, j'espère que ça pourra servir si à l'avenir il vous prend l'envie de vous lancer dans l'aventure d'une remake 2.0. Restez à l'affue pour les prochains posts. Bye !
 
-### [4. Displays] Main Display, Mini LCD & DMD Integration
+### [4. Displays] PC dans la backbox, Main Display, Mini LCD & DMD Integration
+
+Choix du mini PC : Nipogi 16GB RAM Intel N95 with dual screen 
 
 Rajout d'un écran LCD 17'' accroché au panel en bois du GI du fronton
 
