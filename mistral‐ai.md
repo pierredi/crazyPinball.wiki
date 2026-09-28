@@ -107,15 +107,13 @@ Et comme c'est la mode également actuellement, nous avons rajouté une petit é
 
 Incontournables depuis quelques temps déjà, les IAgen (text2image) permettent de donner vie à vos créations graphiques les plus folles. J'ai démarré par la création des nouveaux personnages et de l’univers du Roadshow 2.0 avec le logiciel de Midjourney (version 7 en mai 2025) et rapidement je suis passé au moteur de vidéos sur ce même site (juin 2025). Quelques mois plus tard (fevrier 2026), j'ai complété les créations avec le logiciel de Google : Nano Banana 2 qui offre de grandes capacité d'éditions.
 
-D'autres LLM peuvent alors être utilisés pour augmenter le processus d'idéation. Par exemple, la création de visuels dédiés au bonus perk obtenus dans 4 des villes (boost Jackpot, add-a-ball on action button, add ball save timer...) permet d'obtenir des images très intéressantes.
+D'autres LLM peuvent alors être utilisés pour augmenter le processus d'idéation. Par exemple, la création de visuels dédiés au bonus perk obtenus dans 4 des villes (boost Jackpot, add-a-ball on action button, add ball save timer...) permet d'obtenir des images fun et rapidement.
 
-Slides et Widgets avec intégration de MPF GMC - Animations !
+J'en avais déjà parlé un peu plus tôt, mais c'est bien avec le plugin MPG GMC (Godot) que toutes ces créations graphiques prennent de la valeur, en effet, les concepts de slides et widgets peuvent s'interface désormais (mpf version > 0.8) avec ce moteur de jeu multiplateformes très puissant, qui a des fonctionnalités avancées pour réaliser des animations avec peu d'effort.
 
-Le Video mode
+Nous avons même réussi facilement à intégrer un petit jeu en video mode dans lequel notre bulldozer préféré doit éviter les flying rocks !
 
-Les clins d'oeils aux WPC
-
-Le cas particulier du DMD
+Le cas particulier du DMD...
 
 ### [5. Audio] Sound System: Speakers, Effects & Music
 
