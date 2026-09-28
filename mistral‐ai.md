@@ -7,11 +7,11 @@ En vrac, pour mémo :
 * montée de version mpf 0.57 vers 0.80-dev (2.)
 * préparation des règles (?)
 * penser au draw.io en complément des règles sur tiltforums (1.)
+* les clins d'oeils aux WPC (4)
 * les voix avec elevenlabs (5.)
 * la tracklist de grooves (5.)
 * showcreator (?)
 * dédoubler les images drive et pc local (?)
-* les clins d'oeils aux WPC (?)
 * les mouvements de bouches (5.)
 * trouver des amateurs pour un portage en VPX ! (1.)
 
@@ -97,18 +97,21 @@ Voilà pour les modifications mécanique, j'espère que ça pourra servir si à 
 
 ### [4. Displays] PC dans la backbox, Main Display, Mini LCD & DMD Integration
 
-A l'heure du choix du mini PC, j'ai choisi de partir sur les petits modèles de chez Nipogi (Intel N95/16GB RAM) avec deux sorties écrans (HDMI et Displayport), c'est beaucoup trop puissant pour faire juste tourner Godot+MPF mais j'ai tout de même un peu utilisé les outils de dev comme VS code c'est pratique. Un PC récent de ce type là permet aussi de démarrer rapidement, avec une distribution LUbuntu, et le lancement automatique de Godot+MPF au démarrage, il faut compter une ou deux minutes pour pouvoir lancer une partie au power up, ce qui reste de bonne facture par rapport à un flip moderne comme un SPIKE ou JJP.
+Nous consacrons ce quatrième post à la partie graphique/display de notre jeu.
 
-Branché sur ce PC, l'objectif pour nous a été de démarrer un design moderne de display avec un écran LCD 17''.
-Accroché au panel en bois du GI du fronton et la création d'un nouveau translite dédié, nous avons pu partir sur une reconception complète de l'univers Roadshow 2.0 avec ces personnages et son histoire. Nous y reviendrons.
+A l'heure du choix du mini PC, j'ai choisi de partir sur les petits modèles de chez Nipogi (Intel N95/16GB RAM) avec deux sorties écrans (HDMI et Displayport), c'est beaucoup trop puissant pour faire juste tourner Godot+MPF mais j'ai tout de même un peu utilisé les outils de dev comme VS code et c'est bien pratique. Un PC récent de ce type là permet aussi de démarrer rapidement, avec une distribution LUbuntu, et le lancement automatique de Godot+MPF au démarrage, il faut compter une ou deux minutes pour pouvoir lancer une partie au power up, ce qui reste de bonne facture par rapport à un flip récent comme un SPIKE ou JJP.
 
-Suppression de la radio rouge en plastique et ajout d'un mini LCD 8''
+Branché sur ce PC, l'objectif pour nous a été de démarrer un design moderne de display avec un écran LCD 17''. Accroché au panel en bois du GI du fronton et la création d'un nouveau translite dédié, nous avons pu partir sur une reconception complète de l'univers Roadshow 2.0 avec ces personnages et son histoire. Nous y reviendrons.
+
+Et comme c'est la mode également actuellement, nous avons rajouté une petit écran sur le plateau (Funhouse and Fishtales remake en ont aussi un). C'est à la place de la radio rouge en plastique, au dessus des bumpers à droite du plateau, que viendra se loger le petit écran LCD 8''.
+
+Incontournables depuis quelques temps déjà, les IAgen (text2image) permettent de donner vie à vos créations graphiques les plus folles. J'ai démarré par la création des nouveaux personnages et de l’univers du Roadshow 2.0 avec le logiciel de Midjourney (version 7 en mai 2025) et rapidement je suis passé au moteur de videos sur ce même site (juin 2025). Et quelques mois plus tard (fevrier 2026), j'ai complété les créations avec le logiciel de Google : Nano Banana 2 
+
+Création des personnages / idéation avec d'autres IA gen, ex : les perks
 
 Slides et Widgets avec intégration de MPF GMC - Animations !
 
-les IA gen - Midjourney - 7 (mai 2025) + videos (juin 2025) / Nano Banana 2 (fevrier 2026)
-
-Création des personnages / idéation avec d'autres IA gen, ex : les perks
+Le Video mode
 
 Les clins d'oeils aux WPC
 
