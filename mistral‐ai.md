@@ -112,7 +112,9 @@ J'en avais déjà parlé un peu plus tôt, mais c'est bien avec le plugin MPG GM
 
 Nous avons même réussi facilement à intégrer un petit jeu en video mode dans lequel notre bulldozer préféré doit éviter les flying rocks !
 
-Le cas particulier du DMD...
+Comme vous pouvez le constater sur les photos, mon premier choix a été de conserver le DMD couleur pour en faire un écran supplémentaire. Néanmoins, lors des présentations de la machine sur deux salons, nous somme revenus sur cette décision, en effet, la majorité des joueurs de flippers sont habitués à regarder le DMD et se limite à cette hauteur de vue, ce qui fait que l'écran LCD où nous avions concentrés tout notre travail visuel et d'animation n'était pas exploité par les joueurs, et donc une nouvelle version du translite est en cours d'installation et je vous ferai profité des photos dans un prochain post. 
+
+A bientôt.
 
 ### [5. Audio] Sound System: Speakers, Effects & Music
 
