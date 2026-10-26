@@ -118,6 +118,11 @@ A bientôt.
 
 ### [5. Audio] Sound System: Speakers, Effects & Music
 
+* rachat de speakers Pinsound + ampli 2.1 calé dans la caisse et recablage
+* les voix avec elevenlabs
+* la tracklist de grooves
+* les mouvements de bouches
+
 ### [6. Artwork] Translite and Decals Design
 
 ### [7. WIP] What’s Next for Road Show 2.0?
