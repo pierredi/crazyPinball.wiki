@@ -105,6 +105,7 @@ A bientôt.
 * rachat de speakers Pinsound + ampli 2.1 calé dans la caisse et recablage
 * les voix avec elevenlabs
 * la tracklist de grooves
+* le sound player de GMC
 * les mouvements de bouches
 
 ### [6. Artwork] Translite and Decals Design
