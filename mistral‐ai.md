@@ -102,7 +102,10 @@ A bientôt.
 
 ### [5. Audio] Sound System: Speakers, Effects & Music
 
-* rachat de speakers Pinsound + ampli 2.1 calé dans la caisse et recablage
+Pour ce nouveau post sur le forum, nous allons détailler un peu plus la partie son/audio de la machine.
+Tout d'abord, côté matériel, le son sort désormais directement depuis le PC qui est dans le fronton, afin de bénéficier d'une qualité optimisée, j'ai décidé de changer les haut parleurs. J'ai opté pour un kit SonataSPK, excellent matériel de l'équipe Pinsound. Une fois installés dans le fronton et le cabinet, pour le subwoofer, et recâblés, j'ai positionné un petit amplificateur 2.1 en interface. Et voilà, du son haute qualité, prêt à nous faire bouger durant une partie endiablée.
+
+
 * les voix avec elevenlabs
 * la tracklist de grooves
 * le sound player de GMC
