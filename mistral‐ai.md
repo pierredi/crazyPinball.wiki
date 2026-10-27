@@ -106,20 +106,23 @@ Merci beaucoup Mr Bigg pour ton retour, ça fait plaisir ! J'espère que tu aura
 
 Pour ce nouveau post sur le forum, nous allons détailler un peu plus la partie son/audio de la machine.
 
-Tout d'abord, côté matériel, le son sort désormais directement depuis le PC qui est dans le fronton, afin de bénéficier d'une qualité optimisée, j'ai décidé de changer les haut parleurs. J'ai opté pour un kit SonataSPK, excellent matériel de l'équipe Pinsound. Une fois installés dans le fronton et le cabinet, pour le subwoofer, et recâblés, j'ai positionné un petit amplificateur 2.1 en interface. Et voilà, du son haute qualité, prêt à nous faire bouger durant des parties endiablées.
+Tout d'abord, côté matériel, le son sort désormais directement depuis le PC qui est dans le fronton, afin de bénéficier d'une qualité optimisée, j'ai décidé de changer les haut parleurs. J'ai opté pour un kit SonataSPK, excellent matériel de l'équipe Pinsound. Une fois installés dans le fronton et le cabinet, pour le subwoofer, et recâblés, j'ai positionné un petit amplificateur 2.1 en interface. Comme indiqué dans le poste précédent, j'ai supprimé le speaker panel et le DMD, les speakers sont donc directement attachés au front désormais, comme vous le voyez sur la photo.
+
+Et voilà, du son haute qualité, prêt à nous faire bouger durant des parties endiablées.
+
+En ce qui concerne la musique, un Best Of de ma playliste personnelle est venu alimenté toute la bande son et tourne autour du funk, de la soul et du R&B américains de la fin des années 50 au début des années 80 — l'âge d'or du groove, perfectly coherent with the game's US road-trip theme. Ci-dessous un extrait des musiques utilisées. 
+
+Avec Godot MC, le nouveau plugin Audio de MPF, il est très facile de gérer les fichiers sons, et une fonction particulière "AudioStreamRandomizer" permet de lancer aléatoirement une musique dans une liste.
+
+Pour les effets spéciaux, j'ai pioché dans les sons trouvés sur Internet et aussi sur quelques vieux classiques WPC comme le Twilight Zone ou Monster Bash.
 
 Les callouts des voix sont extremement importants pour le jeu, en effet ils permettent au joueur de savoir quels tirs réalisés sans avoir à lever la tête, regardé l'écran et perdre la bille par inattention ! Avec désormais quatre personnages, c'est plus de 300 callouts qui ont été intégrés au code et calés sur les évènements au fur et mesure de l'avancée dans le jeu.
 
 Pour m'aider sur cette partie, j'ai utilisé l'IA d'Elevenlabs, bien connu pour son moteur text2speech. Toutes les callouts originaux m'ont permis de reproduire les voix de Ted & Red et leur faire dire des nouvelles phrases, et les voix pré enregistrées d'Elevenlabs sont venues complétées pour les deux nouveaux personnages Cab & Bob.
 
-Pour les effets spéciaux, j'ai pioché dans les sons trouvés sur Internet et aussi sur quelques vieux classiques WPC comme le Twilight Zone ou Monster Bash.
+Enfin, le dernier point sur lequel j'ai pas mal cherché c'est la manière dont j'allais pouvoir gérer les mouvements de bouches des deux têtes au fond du plateau. Pour cela je me suis arrêté sur le choix des fonctions MPF "shows" : steps of instructions for things that can be "played" in a certain order with specific timings. Associés à la commande "events_when_played" du "sound_player", j'ai pu créer autant de séquences de mouvements de bouches pour Ted & Red. Voici un exemple pour le callout "Double Jackpot" de Ted.
 
-En ce qui concerne la musique, un Best Of de ma playliste personnelle est venu alimenté toute la bande son et tourne autour du funk, de la soul et du R&B américains de la fin des années 50 au début des années 80 — l'âge d'or du groove, perfectly coherent with the game's US road-trip theme. Ci-dessous un extrait des musiques utilisées. 
-
-
-
-* le sound player de GMC
-* les mouvements de bouches
+C'est tout pour cette partie audio, bonne journée à tous !
 
 ### [6. Artwork] Translite and Decals Design
 
